@@ -1,0 +1,376 @@
+{
+  "users": [
+    {
+      "id": "usr_1",
+      "username": "reception",
+      "passwordHash": "reception123",
+      "role": "receptionist",
+      "name": "Nusrat Jahan (Front Desk Receptionist)"
+    },
+    {
+      "id": "usr_2",
+      "username": "doctor",
+      "passwordHash": "doctor123",
+      "role": "doctor",
+      "name": "Prof. Dr. Abdul Momen (Cardiology Specialist, NICVD)"
+    },
+    {
+      "id": "usr_3",
+      "username": "nandita",
+      "passwordHash": "doctor123",
+      "role": "doctor",
+      "name": "Prof. Dr. Nandita Paul (Medicine & Cardiology Specialist)"
+    },
+    {
+      "id": "usr_4",
+      "username": "akanda",
+      "passwordHash": "doctor123",
+      "role": "doctor",
+      "name": "Prof. Dr. Md. Abdul Kader Akanda (Medicine & Cardiology Specialist)"
+    },
+    {
+      "id": "usr_5",
+      "username": "haque",
+      "passwordHash": "doctor123",
+      "role": "doctor",
+      "name": "Prof. Dr. M Touhidul Haque (Cardiology & Medicine Specialist)"
+    }
+  ],
+  "patients": [
+    {
+      "id": "pat_bd_001",
+      "fullName": "Md. Rafiqul Islam",
+      "age": 58,
+      "gender": "Male",
+      "weight": 74,
+      "height": 172,
+      "bloodPressure": "185/115",
+      "heartRate": 128,
+      "bodyTemperature": 37.8,
+      "oxygenSaturation": 89,
+      "respiratoryRate": 28,
+      "painLevel": 9,
+      "symptoms": "Severe retrosternal crushing chest pain radiating to left arm and jaw, profuse diaphoresis, acute shortness of breath",
+      "durationOfSymptoms": "45 minutes",
+      "medicalHistory": "Type 2 Diabetes (12 yrs), Hypertension, Ex-Smoker",
+      "currentMedicines": "Metformin 500mg, Amlodipine 5mg",
+      "allergies": "Penicillin",
+      "arrivalTime": "2026-08-15T17:15:19.538Z",
+      "emergencyContact": "Son: Tanvir Islam (01711-234567)",
+      "status": "waiting",
+      "department": "Emergency",
+      "priorityScore": 96,
+      "urgency": "Critical"
+    },
+    {
+      "id": "pat_bd_002",
+      "fullName": "Nasreen Sultana",
+      "age": 34,
+      "gender": "Female",
+      "weight": 62,
+      "height": 158,
+      "bloodPressure": "145/95",
+      "heartRate": 112,
+      "bodyTemperature": 38.6,
+      "oxygenSaturation": 91,
+      "respiratoryRate": 26,
+      "painLevel": 7,
+      "symptoms": "Acute bronchial asthma exacerbation, severe audible wheezing, persistent cough, struggling to complete full sentences",
+      "durationOfSymptoms": "3 hours",
+      "medicalHistory": "Chronic Bronchial Asthma",
+      "currentMedicines": "Salbutamol Inhaler as needed",
+      "allergies": "Dust, Aspirin",
+      "arrivalTime": "2026-08-15T17:05:19.539Z",
+      "emergencyContact": "Husband: Tariqul Anwar (01819-876543)",
+      "status": "waiting",
+      "department": "Emergency",
+      "priorityScore": 84,
+      "urgency": "High"
+    },
+    {
+      "id": "pat_bd_003",
+      "fullName": "Tanvir Ahmed",
+      "age": 46,
+      "gender": "Male",
+      "weight": 80,
+      "height": 175,
+      "bloodPressure": "135/88",
+      "heartRate": 98,
+      "bodyTemperature": 39.2,
+      "oxygenSaturation": 96,
+      "respiratoryRate": 20,
+      "painLevel": 8,
+      "symptoms": "Acute right lower quadrant abdominal pain with rebound tenderness (McBurney's point), nausea, high fever with chills",
+      "durationOfSymptoms": "8 hours",
+      "medicalHistory": "No major chronic illnesses",
+      "currentMedicines": "Paracetamol 500mg (self-administered)",
+      "allergies": "None known",
+      "arrivalTime": "2026-08-15T16:50:19.539Z",
+      "emergencyContact": "Brother: Shafi Ahmed (01912-345678)",
+      "status": "waiting",
+      "department": "General Medicine",
+      "priorityScore": 78,
+      "urgency": "High"
+    },
+    {
+      "id": "pat_bd_004",
+      "fullName": "Anowara Begum",
+      "age": 68,
+      "gender": "Female",
+      "weight": 56,
+      "height": 152,
+      "bloodPressure": "170/100",
+      "heartRate": 84,
+      "bodyTemperature": 37.1,
+      "oxygenSaturation": 97,
+      "respiratoryRate": 18,
+      "painLevel": 4,
+      "symptoms": "Episodic severe dizziness, lightheadedness, occipital headache, unsteady gait",
+      "durationOfSymptoms": "2 days",
+      "medicalHistory": "Hypertension, Hyperlipidemia",
+      "currentMedicines": "Losartan 50mg, Atorvastatin 10mg",
+      "allergies": "Sulfa drugs",
+      "arrivalTime": "2026-08-15T16:25:19.539Z",
+      "emergencyContact": "Daughter: Ruma Akhter (01722-998877)",
+      "status": "waiting",
+      "department": "Cardiology",
+      "priorityScore": 58,
+      "urgency": "Medium"
+    },
+    {
+      "id": "pat_bd_005",
+      "fullName": "Sadia Afrin",
+      "age": 8,
+      "gender": "Female",
+      "weight": 24,
+      "height": 122,
+      "bloodPressure": "105/65",
+      "heartRate": 92,
+      "bodyTemperature": 38,
+      "oxygenSaturation": 99,
+      "respiratoryRate": 20,
+      "painLevel": 3,
+      "symptoms": "Dry cough, mild throat irritation, runny nose, active and responsive",
+      "durationOfSymptoms": "1 day",
+      "medicalHistory": "Childhood immunizations up to date",
+      "currentMedicines": "None",
+      "allergies": "None known",
+      "arrivalTime": "2026-08-15T16:10:19.539Z",
+      "emergencyContact": "Mother: Dilruba Begum (01611-334455)",
+      "status": "waiting",
+      "department": "Pediatrics",
+      "priorityScore": 26,
+      "urgency": "Low"
+    },
+    {
+      "id": "pat_bd_006",
+      "fullName": "Kamal Hossain",
+      "age": 29,
+      "gender": "Male",
+      "weight": 71,
+      "height": 170,
+      "bloodPressure": "120/80",
+      "heartRate": 76,
+      "bodyTemperature": 36.8,
+      "oxygenSaturation": 99,
+      "respiratoryRate": 15,
+      "painLevel": 3,
+      "symptoms": "Right lateral ankle sprain following slip, localized swelling and tenderness on weight-bearing, neurovascular intact",
+      "durationOfSymptoms": "2 hours",
+      "medicalHistory": "None",
+      "currentMedicines": "None",
+      "allergies": "None",
+      "arrivalTime": "2026-08-15T15:55:19.539Z",
+      "emergencyContact": "Friend: Shakil Khan (01552-112233)",
+      "status": "waiting",
+      "department": "Orthopedics",
+      "priorityScore": 19,
+      "urgency": "Low"
+    },
+    {
+      "id": "pat_365b9xz",
+      "fullName": "Kabir Hossain",
+      "age": 52,
+      "gender": "Male",
+      "weight": 68,
+      "height": 168,
+      "bloodPressure": "90/55",
+      "heartRate": 124,
+      "bodyTemperature": 39.6,
+      "oxygenSaturation": 93,
+      "respiratoryRate": 26,
+      "painLevel": 7,
+      "symptoms": "High spiking fever with rigors, severe lethargy, confusion, flank tenderness, and oliguria.",
+      "durationOfSymptoms": "18 hours",
+      "medicalHistory": "Type 2 Diabetes, recurrent UTI",
+      "currentMedicines": "Gliclazide 80mg",
+      "allergies": "Cephalosporins",
+      "arrivalTime": "2026-08-15T17:53:17.039Z",
+      "emergencyContact": "Brother: Faruk Hossain (01819-445566)",
+      "department": "Emergency Medicine",
+      "status": "waiting",
+      "priorityScore": 92,
+      "urgency": "Critical"
+    }
+  ],
+  "aiResults": {
+    "pat_bd_001": {
+      "patientId": "pat_bd_001",
+      "urgency": "Critical",
+      "priorityScore": 96,
+      "department": "Emergency",
+      "possibleConditions": [
+        "Acute ST-Elevation Myocardial Infarction (STEMI)",
+        "Acute Coronary Syndrome",
+        "Unstable Angina"
+      ],
+      "recommendedResponse": "Immediate Resuscitation Room transfer. 12-lead ECG STAT, high-flow oxygen, Dual Antiplatelet Therapy (DAPT) protocol, continuous cardiac telemetry, urgent cath lab activation.",
+      "reason": "Severely compromised vitals (SpO2 89%, BP 185/115, HR 128) paired with classic ischemic cardiogenic symptoms and high cardiac risk profile.",
+      "timestamp": "2026-08-15T17:30:19.539Z"
+    },
+    "pat_bd_002": {
+      "patientId": "pat_bd_002",
+      "urgency": "High",
+      "priorityScore": 84,
+      "department": "Emergency",
+      "possibleConditions": [
+        "Acute Severe Asthma Exacerbation",
+        "Bronchospasm",
+        "Acute Respiratory Failure Risk"
+      ],
+      "recommendedResponse": "Immediate nebulized Bronchodilator (Salbutamol + Ipratropium Bromide), supplemental oxygen target SpO2 94-98%, IV Corticosteroids.",
+      "reason": "Hypoxemia (SpO2 91%), tachypnea (RR 26), inability to speak full sentences indicating acute respiratory distress.",
+      "timestamp": "2026-08-15T17:30:19.539Z"
+    },
+    "pat_bd_003": {
+      "patientId": "pat_bd_003",
+      "urgency": "High",
+      "priorityScore": 78,
+      "department": "General Medicine",
+      "possibleConditions": [
+        "Acute Appendicitis",
+        "Acute Mesenteric Adenitis",
+        "Peritoneal Irritation"
+      ],
+      "recommendedResponse": "NPO status, urgent Surgical consultation, abdominal ultrasound / CT scan, IV hydration and broad-spectrum antibiotics.",
+      "reason": "Fever 39.2°C, localized acute peritoneal signs with McBurney tenderness and high pain index.",
+      "timestamp": "2026-08-15T17:30:19.539Z"
+    },
+    "pat_bd_004": {
+      "patientId": "pat_bd_004",
+      "urgency": "Medium",
+      "priorityScore": 58,
+      "department": "Cardiology",
+      "possibleConditions": [
+        "Hypertensive Urgency",
+        "Benign Paroxysmal Positional Vertigo",
+        "Cerebrovascular Transient Episode"
+      ],
+      "recommendedResponse": "Serial blood pressure monitoring, neurological examination, basic metabolic panel, ECG, gradual oral antihypertensive adjustment.",
+      "reason": "Stage 2 hypertension with vestibular symptoms, hemodynamically stable without acute focal neurological deficit.",
+      "timestamp": "2026-08-15T17:30:19.539Z"
+    },
+    "pat_bd_005": {
+      "patientId": "pat_bd_005",
+      "urgency": "Low",
+      "priorityScore": 26,
+      "department": "Pediatrics",
+      "possibleConditions": [
+        "Upper Respiratory Tract Infection (URTI)",
+        "Viral Pharyngitis"
+      ],
+      "recommendedResponse": "Supportive care, hydration, pediatric antipyretic if fever rises, outpatient follow-up if symptoms persist.",
+      "reason": "Normal oxygen saturation, stable vitals, alert and playful pediatric status.",
+      "timestamp": "2026-08-15T17:30:19.539Z"
+    },
+    "pat_bd_006": {
+      "patientId": "pat_bd_006",
+      "urgency": "Low",
+      "priorityScore": 19,
+      "department": "Orthopedics",
+      "possibleConditions": [
+        "Acute Lateral Ankle Inversion Sprain (Grade I/II)"
+      ],
+      "recommendedResponse": "R.I.C.E. protocol (Rest, Ice, Compression, Elevation), plain ankle radiograph (Ottawa Ankle Rules), supportive elastic wrap.",
+      "reason": "Normal vital signs, localized musculoskeletal injury without distal neurovascular deficit.",
+      "timestamp": "2026-08-15T17:30:19.539Z"
+    },
+    "pat_365b9xz": {
+      "patientId": "pat_365b9xz",
+      "urgency": "Critical",
+      "priorityScore": 92,
+      "department": "Emergency Medicine",
+      "possibleConditions": [
+        "Suspected Septic Shock",
+        "Rule out Urosepsis",
+        "Acute Pyelonephritis"
+      ],
+      "recommendedResponse": "Immediate",
+      "reason": "The patient exhibits critical signs of septic shock secondary to pyelonephritis, presenting with hypotension, tachycardia, tachypnea, hyperthermia, confusion, and acute oliguria.",
+      "timestamp": "2026-08-15T17:53:57.269Z"
+    }
+  },
+  "departments": [
+    {
+      "id": "dept_er",
+      "name": "Emergency Medicine",
+      "activeCount": 0
+    },
+    {
+      "id": "dept_cardio",
+      "name": "Cardiology",
+      "activeCount": 1
+    },
+    {
+      "id": "dept_neuro",
+      "name": "Neurology",
+      "activeCount": 0
+    },
+    {
+      "id": "dept_ortho",
+      "name": "Orthopedics",
+      "activeCount": 1
+    },
+    {
+      "id": "dept_peds",
+      "name": "Pediatrics",
+      "activeCount": 1
+    },
+    {
+      "id": "dept_gen",
+      "name": "General Medicine",
+      "activeCount": 2
+    },
+    {
+      "id": "dept_icu",
+      "name": "ICU",
+      "activeCount": 0
+    }
+  ],
+  "history": [
+    {
+      "id": "hist_6k9oaie",
+      "patientId": "pat_365b9xz",
+      "action": "registered",
+      "timestamp": "2026-08-15T17:53:17.039Z",
+      "notes": "Patient registered successfully in reception",
+      "operator": "Receptionist"
+    },
+    {
+      "id": "hist_lap5n4j",
+      "patientId": "pat_365b9xz",
+      "action": "updated",
+      "timestamp": "2026-08-15T17:53:57.270Z",
+      "notes": "Patient clinical information updated",
+      "operator": "System"
+    },
+    {
+      "id": "hist_o00us73",
+      "patientId": "pat_365b9xz",
+      "action": "triaged",
+      "timestamp": "2026-08-15T17:53:57.270Z",
+      "notes": "AI analysis completed: Urgency is Critical (Score: 92/100) recommending Emergency Medicine",
+      "operator": "Gemini Triage Bot"
+    }
+  ]
+}

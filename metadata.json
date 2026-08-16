@@ -1,0 +1,6 @@
+{
+  "name": "AI Emergency Triage System",
+  "description": "An AI-powered emergency triage support system utilizing Google's Gemini API for patient analysis and a Max Heap Priority Queue to optimize medical waitlists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
